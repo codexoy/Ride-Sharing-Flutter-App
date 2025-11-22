@@ -15,20 +15,20 @@
             },
             "oauth_client": [
                 {
-                    "client_id": "931685106039-kqbc85nvfhp7ctr65brjgohrjlsam1d6.apps.googleusercontent.com",
+                    "client_id": "YOUR_OAUTH_CLIENT_ID",
                     "client_type": 3
                 }
             ],
             "api_key": [
                 {
-                    "current_key": "AIzaSyBDaDGq6DESgvbyEnr-GvI1j6UUkpcFI9A"
+                    "current_key": "YOUR_ANDROID_API_KEY"
                 }
             ],
             "services": {
                 "appinvite_service": {
                     "other_platform_oauth_client": [
                         {
-                            "client_id": "931685106039-kqbc85nvfhp7ctr65brjgohrjlsam1d6.apps.googleusercontent.com",
+                            "client_id": "YOUR_OAUTH_CLIENT_ID",
                             "client_type": 3
                         }
                     ]
