@@ -1,59 +1,50 @@
-# Flutter Taxi App [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+**Ride-Sharing Flutter App**
+
+A Flutter-based ride-sharing application implemented using the BLOC pattern. The application includes the following functionality:
+
+- Display of taxi markers at various map locations (using static positions)
+- Multiple animations throughout the interface
+- Polyline rendering on maps (utilizing hardcoded data from Google Maps API)
+- Cross-platform compatibility (Android & iOS)
+
+The BLOC architecture facilitates state management and centralized data access within the project. This state management approach is officially recommended by Google for Flutter development.
+
+**Application Preview**
 
 
-A Flutter starter taxi app built with BLOC pattern. It has following features
-
-  - Taxi markers showing on different position on map (Based on static position)
-  - Different animations across different part of screen 
-  - Polyline showing on map (Hardcoded data from Google Maps API)
-  - Runs on both Android & IOS.
-  -  It helps in managing state and make access to data from a central place in your project.
-  - Its a state management system for Flutter recommended by Google developers.
-
-### Screenshots
 
 ![makephotogallery.net_1580238239.jpg](https://www.dropbox.com/s/dgd40s5752y2jsl/makephotogallery.net_1580238239.jpg?dl=0&raw=1)
 
-### Video Recording
+
 ![video.gif](https://firebasestorage.googleapis.com/v0/b/smart-ordr.appspot.com/o/ezgif.com-resize.gif?alt=media&token=3d9a010b-ba52-4045-a24e-cb3078e2a2f1)
-### Dependencies
 
-This project is built with various awesome open sourced libraries
+**Dependencies**
 
-* [google_maps_flutter](https://pub.dev/packages/google_maps_flutter) -  to show map on screen (Still in beta version)
-* [flutter_bloc](https://pub.dev/packages/flutter_bloc) - to mantain state and make every widget independent using blocs 
-* [bloc](https://pub.dev/packages/bloc) - to listen events on taps by user and dispatch new state to other widgets
-* [equatable](https://pub.dev/packages/equatable) - to make models comparable (Nice Library) 
-* [shimmer](https://pub.dev/packages/shimmer) - to show nice loading effect
-* [location](https://pub.dev/packages/location) - to get current location of user (Feature to be developed)
+This project integrates several open-source libraries:
 
+- `google_maps_flutter` - Map display functionality (beta version)
+- `flutter_bloc` - State management and widget independence
+- `bloc` - Event handling and state distribution
+- `equatable` - Model comparison utilities
+- `shimmer` - Loading animation effects
+- `location` - User location services (under development)
 
-### Installation
+**Installation**
 
-Add your API_KEY and your own credentials from your firebase project to android and ios folders. Run following command in cmd and then run your app
-
-```sh
+1. Configure your API_KEY and Firebase credentials in the Android and iOS directories
+2. Execute the following command:
+```bash
 $ pub get
 ```
-### Credits
-Kudos to [Dibbendo Pranto](https://dribbble.com/Dibbendopranto) for this design.
 
-### Development
+**Design Attribution**
 
-We love contributors. Looking forward to as many as possible.
-App may still have issues and bugs that may have a quick fix that we missed while development.
+UI design credits: Dibbendo Pranto
 
-### Developer
+**Development**
 
-We are a team of digital nomads who believe in open-source development and free-for-all products.
-We welcome anyone who is genuine and interested in developing great product that solve real world problems.
+We welcome contributions from developers. The application may contain unresolved issues or bugs that require attention.
 
-You can get in touch with us at dev@ocg.technology
+**Development Team**
 
-## How can I support developers?
-- Star our GitHub repo
-- Create pull requests, submit bugs, suggest new features or documentation updates
-
-
-## Can I hire you guys?
-Yes! We are available for hire. Visit [our homepage](https://ocg.technology/) or simply leave us a note to contact@ocg.technology. We will be happy to work with you!
+We are a distributed team specializing in open-source development and publicly accessible products. We encourage genuine contributors interested in solving practical problems through software development.
